@@ -1,0 +1,30 @@
+{
+  "name": "react_parcel",
+  "version": "1.0.0",
+  "description": "react parcel project",
+  "source": "index.html",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/5062asc/react_parcel.git"
+  },
+  "keywords": [
+    "parcel",
+    "react"
+  ],
+  "author": "akhil",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/5062asc/react_parcel/issues"
+  },
+  "homepage": "https://github.com/5062asc/react_parcel#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
